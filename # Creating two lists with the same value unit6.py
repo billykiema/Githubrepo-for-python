@@ -13,3 +13,4 @@ print(f"list_a is list_c: {list_a is list_c}")  # True - they are identical obje
 print(f"Memory address of list_a: {id(list_a)}")
 print(f"Memory address of list_b: {id(list_b)}")
 print(f"Memory address of list_c: {id(list_c)}")
+print("i love git")
